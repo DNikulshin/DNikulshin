@@ -9,7 +9,7 @@
 ## Коротко
 
 Полтора года в найме и два года своих систем. Собираю сервисы целиком: схема данных, API, интерфейс, деплой.
-Проверяемое: **12 публичных репозиториев с GitHub Actions, 8 из них с CI-проверками, в 11 есть тесты**.
+Проверяемое на 7 декабря 2026: **29 публичных репозиториев без форков, в 15 CI запускается на push и pull request, в 17 есть тесты**.
 
 | Проект | Что это | Проверка |
 | --- | --- | --- |
@@ -19,6 +19,12 @@
 | [**pc-remote**](https://github.com/DNikulshin/pc-remote) | Управление парком Windows-машин: агент-служба, очередь команд, релизы. Fastify, Prisma, Expo | 5 workflow · 8 spec-файлов · релизы |
 | [**support-ticketing-system**](https://github.com/DNikulshin/support-ticketing-system) | Helpdesk: NestJS 11, Prisma, JWT + RBAC, Swagger, React 19 на Vite | 2 workflow · unit + e2e |
 | [**AnyWhereDesk**](https://github.com/DNikulshin/AnyWhereDesk) | Self-hosted удалённый доступ к Windows: Guacamole, Caddy, HTTPS, 2FA | MIT |
+
+## Где что лежит
+
+Здесь витрина: проекты, которые показываю, и форки, в которые вношу правки. Учебные, тестовые и
+завершённые репозитории вынесены в отдельный аккаунт [DNikulshinWork](https://github.com/DNikulshinWork) —
+чтобы список проектов не приходилось листать в поисках нужного.
 
 ---
 
@@ -59,6 +65,21 @@
 - **Разбор границ ответственности** — в [вики профиля](https://github.com/DNikulshin/DNikulshin/wiki):
   16 страниц про владение данными, направление зависимостей и анти-паттерны. Это рабочая методика,
   а не готовый фреймворк: Turborepo там описан как следующий шаг, в проектах пока не применяется.
+
+---
+
+## Форки: локализации и зеркала
+
+Три форка — это работа, а не зеркала.
+
+| Форк | Что сделано |
+| --- | --- |
+| [**Smart-TV-Remote-Control**](https://github.com/DNikulshin/Smart-TV-Remote-Control) | Русская локализация пульта (Samsung Tizen, LG webOS, Roku ECP, Sony BRAVIA), переключатель языка, документация на русском |
+| [**HyperGesture-ru**](https://github.com/DNikulshin/HyperGesture-ru) | Русский интерфейс, установка без Shizuku, поддержка Android 9+ |
+| [**stackedit**](https://github.com/DNikulshin/stackedit) | Сборка 2026 года, PWA без магазина приложений, бэкап данных, русская документация |
+
+Остальные форки — `remote-desktop-clients`, `pi-coding-agent-forge`, `playwright`, `Granit-Survival` —
+зеркала для патчей и отладки, самостоятельными проектами их не считаю.
 
 ---
 
